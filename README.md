@@ -1,5 +1,7 @@
 # Jev Control Room
 
+[![Live Demo](https://img.shields.io/badge/Live-jev--control--room.vercel.app-cebbef?style=flat-square&logo=vercel&logoColor=18181b)](https://jev-control-room.vercel.app) [![Portfolio](https://img.shields.io/badge/Portfolio-jorgetavares.dev%2Fportfolio-18181b?style=flat-square)](https://jorgetavares.dev/portfolio)
+
 Decide first. Generate less.
 
 A visual control room for **TypeSafe Jev**, built around a simple idea: AI does not always need to generate text. For routing, gating, scoring, and agent control, the useful output is often a typed decision plus uncertainty.
